@@ -74,12 +74,6 @@
             color: $button-light;
             transition: $transition-base;
           }
-
-          strong > .badge {
-            background-color: $info !important;
-            color: $white !important;
-            transition: $transition-base;
-          }
         }
       }
     }
