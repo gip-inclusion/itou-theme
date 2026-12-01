@@ -158,7 +158,7 @@ const renderDeleteCommentModal = () => {
             <button class="btn btn-outline-primary" data-bs-dismiss="modal" aria-label="Annuler la suppression du commentaire" type="button">
               Annuler
             </button>
-            <button class="btn btn-ico btn-primary btn-sm" data-bs-dismiss="modal" aria-label="Supprimer le commentaire" type="button">
+            <button class="btn btn-ico btn-primary" data-bs-dismiss="modal" aria-label="Supprimer le commentaire" type="button">
               <i class="ri-delete-bin-line fw-normal" aria-hidden="true"></i>
               <span>Supprimer</span>
             </button>
