@@ -111,6 +111,12 @@
   overflow: initial !important;
 }
 
+// Désactive l'ancrage de défilement du viewport : évite le saut quand un collapse
+// au-dessus de la zone visible change de hauteur. À appliquer sur <html>.
+html:has(.has-no-transition) {
+  overflow-anchor: none;
+}
+
 .has-collapse-caret {
   position: relative;
   text-decoration: none;
