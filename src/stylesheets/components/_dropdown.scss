@@ -38,11 +38,17 @@
   }
 }
 
+.dropdown-item {
+  .form-check {
+    margin-bottom: 0;
+  }
+}
+
 .dropdown-header {
-  @extend .fs-sm;
+  @extend .fs-xs;
   text-transform: uppercase;
   font-weight: $font-weight-bold;
-  padding-bottom: 0;
+  padding-top: $dropdown-header-padding-x;
 }
 
 .dropdown {

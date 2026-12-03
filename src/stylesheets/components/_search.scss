@@ -31,6 +31,25 @@
         background-image: none !important;
         border-radius: $border-radius-lg !important;
       }
+
+      .form-control:focus {
+        outline-offset: 2px !important;
+        outline: $blue 2px solid !important;
+        border-radius: $input-border-radius !important;
+      }
+
+      &:has(.form-control:focus:not(:focus-visible)) {
+        outline: 0 !important;
+      }
+
+      &:has(.form-control:focus-visible) {
+        outline: 0 !important;
+      }
+    }
+
+    .dropdown-header,
+    .dropdown-item {
+      white-space: normal;
     }
 
     &__grid {

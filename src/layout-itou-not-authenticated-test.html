@@ -190,34 +190,6 @@
                 <button type="submit" class="btn btn-primary">Valider</button>
               </form>
               <br>
-              <br>
-              <div class="w-25 pb-3">
-                <span class="badge badge-xs rounded-pill bg-primary">Machin truc</span>
-                <br>
-                <span class="badge badge-sm rounded-pill bg-primary">Machin truc</span>
-                <br><br>
-                <div class="dropdown">
-                  <button type="button" class="badge badge-base rounded-pill bg-important dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">
-                    Machin avec dropdown
-                  </button>
-                  <ul class="dropdown-menu">
-                    <li><a class="dropdown-item" href="#">Action</a></li>
-                    <li><a class="dropdown-item" href="#">Another action</a></li>
-                    <li><a class="dropdown-item" href="#">Something else here</a></li>
-                  </ul>
-                </div>
-                <br><br>
-                <span class="badge badge-base rounded-pill bg-info">
-                  <i class="ri-at-line" aria-hidden="true"></i>
-                  Machin truc icone
-                </span>
-                <br><br>
-                <span class="badge badge-base rounded-pill bg-important">
-                  Nouveau <small>Expire le 12/08/26</small>
-                </span>
-                <br><br>
-                <span class="badge badge-xl rounded-pill bg-primary">Machin truc</span>
-              </div>
               <p>
                 <button type="button" class="btn btn-sm btn-primary" id="liveToastBtn">Show live toast</button>
               </p>
@@ -225,11 +197,6 @@
               <p>Maiores atque provident soluta nam tenetur cupiditate corrupti quisquam eveniet hic iusto necessitatibus aperiam, rerum ex, quia molestias doloribus officiis.</p>
               <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae mollitia, maiores atque provident soluta nam tenetur cupiditate corrupti quisquam eveniet hic iusto necessitatibus aperiam, rerum ex, quia molestias doloribus officiis.</p>
               <p id="ancreTest">Ici ancre test ipsum dolor sit amet, consectetur adipisicing elit. Molestiae mollitia, maiores atque provident soluta nam tenetur cupiditate corrupti quisquam eveniet hic iusto necessitatibus aperiam, rerum ex, quia molestias doloribus officiis.</p>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae mollitia, maiores atque provident soluta nam tenetur cupiditate corrupti quisquam eveniet hic iusto necessitatibus aperiam, rerum ex, quia molestias doloribus officiis.</p>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae mollitia, maiores atque provident soluta nam tenetur cupiditate corrupti quisquam eveniet hic iusto necessitatibus aperiam, rerum ex, quia molestias doloribus officiis.</p>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae mollitia, maiores atque provident soluta nam tenetur cupiditate corrupti quisquam eveniet hic iusto necessitatibus aperiam, rerum ex, quia molestias doloribus officiis.</p>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae mollitia, maiores atque provident soluta nam tenetur cupiditate corrupti quisquam eveniet hic iusto necessitatibus aperiam, rerum ex, quia molestias doloribus officiis.</p>
-              <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae mollitia, maiores atque provident soluta nam tenetur cupiditate corrupti quisquam eveniet hic iusto necessitatibus aperiam, rerum ex, quia molestias doloribus officiis.</p>
               <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae mollitia, maiores atque provident soluta nam tenetur cupiditate corrupti quisquam eveniet hic iusto necessitatibus aperiam, rerum ex, quia molestias doloribus officiis.</p>
             </div>
           </div>
@@ -291,6 +258,165 @@
           </div>
         </div>
       </section>
+
+
+      <div class="p-home">
+        <section class="s-home-search">
+          <div class="s-home-search__container container">
+            <div class="s-home-search__row row">
+              <div class="s-home-search__col col-12">
+                <img class="s-home-search__visuel" src="https://demo.emplois.inclusion.beta.gouv.fr/static/img/home/illustration-search.4cce6ec16411.webp" alt="" width="1305" height="870">
+                <h1>
+                  Tous les emplois, les services d’insertion,
+                  <br class="d-none d-md-inline">
+                  et les accompagnateurs autour de vous
+                </h1>
+                <ul class="nav justify-content-center gap-2 mb-3" id="searchTab" role="tablist" aria-label="Type de recherche">
+                  <li class="nav-item" role="presentation">
+                    <button class="s-home-search__badge" id="company-tab" data-bs-toggle="tab" data-bs-target="#home" type="button" role="tab" aria-controls="home" aria-selected="false" tabindex="0">
+                      <i class="ri-briefcase-line mr-1 d-none d-md-inline" aria-hidden="true"></i>
+                      <span class="d-none d-md-inline">Un emploi inclusif</span>
+                      <span class="d-md-none">Emploi inclusif</span>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="s-home-search__badge active" id="services-tab" data-bs-toggle="tab" data-bs-target="#profile" type="button" role="tab" aria-controls="profile" aria-selected="true" tabindex="-1">
+                      <i class="ri-compass-3-line me-1 d-none d-md-inline" aria-hidden="true"></i>
+                      <span class="d-none d-md-inline">Un service d’insertion</span>
+                      <span class="d-md-none">Service d’insertion</span>
+                    </button>
+                  </li>
+                  <li class="nav-item" role="presentation">
+                    <button class="s-home-search__badge" id="prescribers-tab" data-bs-toggle="tab" data-bs-target="#messages" type="button" role="tab" aria-controls="messages" aria-selected="false" tabindex="-1">
+                      <i class="ri-user-line me-1 d-none d-md-inline" aria-hidden="true"></i>
+                      <span class="d-none d-md-inline">Un accompagnement</span>
+                      <span class="d-md-none">Accompagnement</span>
+                    </button>
+                  </li>
+                </ul>
+                <div class="tab-content">
+                  <div class="tab-pane" id="home" role="tabpanel" aria-labelledby="company-tab" tabindex="0">
+                    <div class="c-search">
+                      <div class="c-search__bar">
+                        <form action="" role="search" aria-label="Rechercher un emploi inclusif">
+                          <div class="c-search__bar__grid">
+                            <div class="input-group input-group-lg flex-nowrap align-items-center">
+                              <label class="input-group-text mb-0" for="form.city.id_for_label">
+                                <span class="visually-hidden">{{ form.city.label }}</span>
+                                <i class="ri-map-pin-line fw-medium ri-xl text-tertiary" aria-hidden="true"></i>
+                              </label>
+                              <input type="text" name="keyword" placeholder="Ville ou code postal" class="form-control" id="form.city.id_for_label">
+                            </div>
+                            <div class="input-group input-group-lg">
+                              <button type="submit" class="btn btn-block btn-ico btn-primary" aria-label="Rechercher un emploi inclusif par ville ou code postal">
+                                <i class="ri-search-line ri-xl fw-bold" aria-hidden="true"></i>
+                                <span class="me-1">Rechercher</span>
+                              </button>
+                            </div>
+                          </div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="tab-pane active" id="profile" role="tabpanel" aria-labelledby="services-tab" tabindex="0">
+                    <div class="c-search">
+                      <div class="c-search__bar">
+                        <form action="" role="search" aria-label="Rechercher un service d’insertion">
+                          <div class="c-search__bar__grid">
+                            <div class="input-group input-group-lg flex-nowrap align-items-center">
+                              <label class="input-group-text mb-0" for="id_services_city">
+                                <span class="visually-hidden">Ville</span>
+                                <i class="ri-map-pin-line fw-medium ri-xl text-tertiary" aria-hidden="true"></i>
+                              </label>
+                              <input type="text" name="keyword" placeholder="Ville ou code postal" class="form-control" id="id_services_city">
+                            </div>
+                            <div class="input-group input-group-search input-group-lg flex-nowrap align-items-center">
+                              <label class="input-group-text input-group-text-compass mb-0" for="id_services_keyword">
+                                <span class="visually-hidden">Entrez un mot-clé</span>
+                                <i class="ri-compass-3-line fw-medium ri-xl text-tertiary" aria-hidden="true"></i>
+                              </label>
+                              <div class="dropdown w-100">
+                                <input type=" text" name="keyword" autocomplete="off" placeholder="Mot-clé, nom de structure, thématique" class="form-control" id="id_services_keyword">
+                                <div class="dropdown-menu">
+                                  <fieldset>
+                                    <legend class="dropdown-header">Recherche par mot-clé</legend>
+                                    <ul class="list-unstyled mb-0">
+                                      <li class="dropdown-item">
+                                        <div class="form-check">
+                                          <input id="id_keyword_filter" class="form-check-input" name="keyword_filter" type="checkbox" value="famille">
+                                          <label for="id_keyword_filter" class="form-check-label">Services qui contiennent <strong class="text-tertiary">« Famille »</strong></label>
+                                        </div>
+                                      </li>
+                                    </ul>
+                                  </fieldset>
+                                  <hr class="dropdown-divider">
+                                  <fieldset>
+                                    <legend class="dropdown-header">Recherche par thématiques et besoins suggérés</legend>
+                                    <div class="dropdown-item">
+                                      <div class="form-check">
+                                        <input id="id_theme_filter_all" class="form-check-input" name="theme_filter" type="checkbox" value="garde-enfant">
+                                        <label for="id_theme_filter_all" class="form-check-label">Famille</label>
+                                      </div>
+                                    </div>
+                                    <ul class="list-unstyled mb-0">
+                                      <li class="dropdown-item">
+                                        <div class="form-check ms-4">
+                                          <input id="id_theme_filter_0" class="form-check-input" name="theme_filter" type="checkbox" value="garde-enfant">
+                                          <label for="id_theme_filter_0" class="form-check-label">Garde d'enfant</label>
+                                        </div>
+                                      </li>
+                                      <li class="dropdown-item">
+                                        <div class="form-check ms-4">
+                                          <input id="id_theme_filter_1" class="form-check-input" name="theme_filter" type="checkbox" value="prise- en-charge-personne-dependante">
+                                          <label for="id_theme_filter_1" class="form-check-label">Prise en charge d’une personne dépendantePrise en charge d’une personne dépendante</label>
+                                        </div>
+                                      </li>
+                                    </ul>
+                                  </fieldset>
+                                </div>
+                              </div>
+                            </div>
+                            <div class="input-group input-group-lg">
+                              <button type="submit" class="btn btn-block btn-ico btn-primary js-search-button" aria-label="Rechercher un service d'insertion par ville ou code postal">
+                                <i class="ri-search-line ri-xl fw-bold" aria-hidden="true"></i>
+                                <span class="me-1">Rechercher</span>
+                              </button>
+                            </div>
+                          </div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="tab-pane" id="messages" role="tabpanel" aria-labelledby="prescribers-tab" tabindex="0">
+                    <div class="c-search">
+                      <div class="c-search__bar">
+                        <form action="" role="search" aria-label="Rechercher un accompagnement">
+                          <div class="c-search__bar__grid">
+                            <div class="input-group input-group-lg flex-nowrap align-items-center">
+                              <label class="input-group-text mb-0" for="id_prescribers_city">
+                                <span class="visually-hidden">Ville</span>
+                                <i class="ri-map-pin-line fw-medium ri-xl text-tertiary" aria-hidden="true"></i>
+                              </label>
+                              <input type="text" name="keyword" placeholder="Ville ou code postal" class="form-control" id="id_prescribers_city">
+                            </div>
+                            <div class="input-group input-group-lg">
+                              <button type="submit" class="btn btn-block btn-ico btn-primary js-search-button" aria-label="Rechercher un accompagnement par ville ou code postal">
+                                <i class="ri-search-line ri-xl fw-bold" aria-hidden="true"></i>
+                                <span class="me-1">Rechercher</span>
+                              </button>
+                            </div>
+                          </div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <p class="s-home-search__note">Recherche libre et sans compte. Créez un compte pour postuler, orienter ou publier.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
 
       <div class="c-offcanvas-filters offcanvas offcanvas-end" tabindex="-1" aria-labelledby="offcanvasFiltersLabel" id="offcanvasFilters">
         <div class="offcanvas-header">
@@ -497,6 +623,85 @@
             });
           });
         }
+      })();
+
+      (function searchKeywordMenu() {
+        const searchKeywordInput = document.querySelector('#id_services_keyword');
+        const searchKeywordWrapper = searchKeywordInput.parentElement;
+        const menu = searchKeywordWrapper.querySelector('.dropdown-menu');
+        const cityInput = document.querySelector('#id_services_city');
+        const grid = searchKeywordInput.closest('.c-search__bar__grid');
+
+        const mdUp = window.matchMedia('(min-width: 768px)');
+        const isHomePage = document.querySelector('.p-home') !== null;
+
+        // Spans from the start of the city field to the end of the keyword field, as in les-emplois.
+        function alignMenu() {
+          if (!isHomePage || !mdUp.matches) {
+            menu.style.left = '';
+            menu.style.width = '';
+            return;
+          }
+          const left = cityInput.getBoundingClientRect().left;
+          menu.style.left = `${left - grid.getBoundingClientRect().left}px`;
+          menu.style.width = `${searchKeywordInput.getBoundingClientRect().right - left}px`;
+        }
+
+        searchKeywordInput.addEventListener('focus', function () {
+          alignMenu();
+          menu.classList.add('show');
+        });
+
+        window.addEventListener('resize', function () {
+          if (menu.classList.contains('show')) {
+            alignMenu();
+          }
+        });
+
+        searchKeywordInput.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            menu.classList.remove('show');
+          }
+        });
+
+        // A label is not focusable: pressing it would move focus to a focusable ancestor outside the menu and close it.
+        menu.addEventListener('mousedown', function (e) {
+          e.preventDefault();
+        });
+
+        searchKeywordWrapper.addEventListener('focusout', function (e) {
+          if (e.relatedTarget && !searchKeywordWrapper.contains(e.relatedTarget)) {
+            menu.classList.remove('show');
+          }
+        });
+
+        document.addEventListener('click', function (e) {
+          if (!searchKeywordWrapper.contains(e.target)) {
+            menu.classList.remove('show');
+          }
+        });
+      })();
+
+      (function themeFilterIndeterminate() {
+        const allCheckbox = document.querySelector('#id_theme_filter_all');
+        const themeCheckboxes = document.querySelectorAll('input[name="theme_filter"]:not(#id_theme_filter_all)');
+
+        function updateAllCheckbox() {
+          const checkedCount = Array.from(themeCheckboxes).filter((checkbox) => checkbox.checked).length;
+          allCheckbox.checked = checkedCount === themeCheckboxes.length;
+          allCheckbox.indeterminate = checkedCount > 0 && checkedCount < themeCheckboxes.length;
+        }
+
+        themeCheckboxes.forEach((checkbox) => checkbox.addEventListener('change', updateAllCheckbox));
+
+        allCheckbox.addEventListener('change', function () {
+          themeCheckboxes.forEach((checkbox) => {
+            checkbox.checked = allCheckbox.checked;
+          });
+          updateAllCheckbox();
+        });
+
+        updateAllCheckbox();
       })();
     </script>
   </body>

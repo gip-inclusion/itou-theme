@@ -87,6 +87,7 @@
       }
 
       &__grid {
+        position: relative;
         grid-column-gap: 0;
 
         > .input-group {
@@ -102,6 +103,23 @@
         .input-group-text {
           border: none !important;
         }
+
+        .input-group-search {
+          @include media-breakpoint-up(md) {
+            // Lets the grid, not the keyword cell, position the menu.
+            position: static;
+
+            .dropdown {
+              position: static;
+
+              .dropdown-menu {
+                top: 100%;
+                left: 0;
+              }
+            }
+          }
+        }
+
         .input-group-text-compass {
           border-radius: 0;
           @include media-breakpoint-up(md) {
