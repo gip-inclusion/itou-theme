@@ -1,1 +1,0 @@
-import{t as e}from"./iframe-DiggYd3x.js";e();
