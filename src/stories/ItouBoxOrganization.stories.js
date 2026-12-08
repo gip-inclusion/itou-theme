@@ -36,12 +36,8 @@ Cette story présenté la variante metier \`.c-box--organization\` pour afficher
 };
 
 const renderOrganization = ({ collapsible }) => {
-  const summaryAttributesOpen = collapsible
-    ? '<button class="c-box--organization__summary w-100" type="button" data-bs-toggle="collapse" data-bs-target="#collapseStructureStorybook" aria-expanded="false" aria-controls="collapseStructureStorybook">'
-    : '<div class="c-box--organization__summary">';
-  const summaryAttributesClose = collapsible
-    ? '</button>'
-    : '</div>';
+  const summaryAttributesOpen = collapsible ? '<button class="c-box--organization__summary w-100" type="button" data-bs-toggle="collapse" data-bs-target="#collapseStructureStorybook" aria-expanded="false" aria-controls="collapseStructureStorybook">' : '<div class="c-box--organization__summary">';
+  const summaryAttributesClose = collapsible ? "</button>" : "</div>";
   const detailsOpen = collapsible ? ' class="c-box--organization__detail collapse" id="collapseStructureStorybook"' : ' class="c-box--organization__detail"';
 
   return `
@@ -65,7 +61,7 @@ const renderOrganization = ({ collapsible }) => {
         </li>
         <li>
           <i class="ri-mail-line fw-normal me-2" aria-hidden="true"></i>
-          contact+etti@inclusion.beta.gouv.fr
+          <span class="text-truncate">contact+etti@inclusion.beta.gouv.fr</span>
           <button class="btn-link fw-medium ms-1" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-trigger="manual" data-bs-title="Copie!" data-it-clipboard-button="copy" data-it-copy-to-clipboard="contact+etti@inclusion.beta.gouv.fr" aria-label="Copier l'email">
             <i class="ri-file-copy-line" aria-hidden="true"></i>
           </button>
@@ -79,7 +75,7 @@ const renderOrganization = ({ collapsible }) => {
         </li>
         <li>
           <i class="ri-global-line fw-normal me-2" aria-hidden="true"></i>
-          <a href="" rel="noopener" target="_blank" class="btn-link fw-medium has-external-link" aria-label="Site web (ouverture dans un nouvel onglet)">avenir.etti.com</a>
+          <a href="" rel="noopener" target="_blank" class="btn-link fw-normal has-external-link" aria-label="Site web avenir.etti.com (ouverture dans un nouvel onglet)">avenir.etti.com</a>
         </li>
       </ul>
       <a href="#" class="btn btn-secondary btn-block mt-3">Voir la fiche de l'entreprise</a>

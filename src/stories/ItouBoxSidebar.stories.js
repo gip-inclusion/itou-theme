@@ -58,17 +58,17 @@ Par défaut, la box est blanche avec une bordure grise. Elle peut également pre
 };
 
 const renderBoxCoordonnees = () => `
-<div class="c-box mb-3 mb-md-4">
+<div class="c-box c-box--coordinates mb-3 mb-md-4">
   <h3>Coordonnées</h3>
   <div class="d-flex text-secondary fs-sm">
     <i class="ri-map-pin-2-line me-2" aria-hidden="true"></i>
     <address class="m-0">Route d'Altaves, 13103 Saint-Étienne-du-Grès</address>
   </div>
   <hr class="my-3">
-  <ul class="fs-sm list-unstyled mb-0">
+  <ul class="c-box--coordinates__list-contact">
     <li>
       <i class="ri-mail-line fw-normal me-2" aria-hidden="true"></i>
-      <a href="mailto:contact+ei@inclusion.gouv.fr" aria-label="Contact par mail" class="text-break">contact+ei@inclusion.gouv.fr</a>
+      <a href="mailto:contact+ei@inclusion.gouv.fr" aria-label="Contact par mail contact+test-ei@inclusion.gouv.fr" class="text-truncate">contact+test-ei@inclusion.gouv.fr</a>
       <button class="btn-link fw-medium ms-1" type="button" data-it-clipboard-button="copy" data-it-copy-to-clipboard="contact+ei@inclusion.gouv.fr" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-trigger="manual" data-bs-title="Copié !">
         <i class="ri-file-copy-line fw-normal" aria-hidden="true"></i>
         <span class="visually-hidden">Copier</span>
@@ -84,7 +84,7 @@ const renderBoxCoordonnees = () => `
     </li>
     <li>
       <i class="ri-global-line fw-normal me-2" aria-hidden="true"></i>
-      <a href="http://www.garage-martinet.com" rel="noopener" target="_blank" class="btn-link fw-medium has-external-link" aria-label="Site web (ouverture dans un nouvel onglet)">
+      <a href="http://www.garage-martinet.com" rel="noopener" target="_blank" class="btn-link fw-normal has-external-link text-truncate" aria-label="Site web www.garage-martinet.com (ouverture dans un nouvel onglet)">
         http://www.garage-martinet.com
       </a>
     </li>

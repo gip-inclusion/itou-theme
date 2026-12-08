@@ -94,6 +94,24 @@
     }
   }
 
+  &--coordinates {
+    &__list-contact {
+      @extend .fs-sm;
+      @extend .list-unstyled;
+      @extend .lh-sm;
+      @extend .mb-0;
+
+      li {
+        display: flex;
+        align-content: center;
+
+        &:not(:last-child) {
+          @extend .pb-1;
+        }
+      }
+    }
+  }
+
   &--accompagnateur {
     &__summary {
       display: grid;
