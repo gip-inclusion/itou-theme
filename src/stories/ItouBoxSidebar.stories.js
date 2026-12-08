@@ -74,6 +74,20 @@ const renderBoxCoordonnees = () => `
         <span class="visually-hidden">Copier</span>
       </button>
     </li>
+    <li id="collapseMail01Show" class="collapse has-no-transition show collapseMail01">
+      <i class="ri-mail-line fw-normal me-2" aria-hidden="true"></i>
+      <button class="btn-link fw-normal" type="button" data-bs-toggle="collapse" data-bs-target=".collapseMail01" aria-expanded="false" aria-controls="collapseMail01Show collapseMail01Hide">
+        <span>Afficher l’adresse e-mail</span>
+      </button>
+    </li>
+    <li id="collapseMail01Hide" class="collapse has-no-transition collapseMail01">
+      <i class="ri-mail-line fw-normal me-2" aria-hidden="true"></i>
+      <a href="mailto:contact+ei@inclusion.gouv.fr" aria-label="Contact par mail contact+test-ei@inclusion.gouv.fr" class="text-truncate">contact+test-ei@inclusion.gouv.fr</a>
+      <button class="btn-link fw-medium ms-1" type="button" data-it-clipboard-button="copy" data-it-copy-to-clipboard="contact+ei@inclusion.gouv.fr" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-trigger="manual" data-bs-title="Copié !">
+        <i class="ri-file-copy-line fw-normal" aria-hidden="true"></i>
+        <span class="visually-hidden">Copier</span>
+      </button>
+    </li>
     <li>
       <i class="ri-phone-line fw-normal me-2" aria-hidden="true"></i>
       +3 3 (0 )1 92 00 69 52
