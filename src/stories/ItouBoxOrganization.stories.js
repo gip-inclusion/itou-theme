@@ -61,7 +61,7 @@ const renderOrganization = ({ collapsible }) => {
         </li>
         <li>
           <i class="ri-mail-line fw-normal me-2" aria-hidden="true"></i>
-          <span class="text-truncate">contact+etti@inclusion.beta.gouv.fr</span>
+          <a href="mailto:contact+ei@inclusion.gouv.fr" aria-label="Contact par mail contact+test-ei@inclusion.gouv.fr" class="text-truncate">contact+test-ei@inclusion.gouv.fr</a>
           <button class="btn-link fw-medium ms-1" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-trigger="manual" data-bs-title="Copie!" data-it-clipboard-button="copy" data-it-copy-to-clipboard="contact+etti@inclusion.beta.gouv.fr" aria-label="Copier l'email">
             <i class="ri-file-copy-line" aria-hidden="true"></i>
           </button>
@@ -75,7 +75,7 @@ const renderOrganization = ({ collapsible }) => {
         </li>
         <li>
           <i class="ri-global-line fw-normal me-2" aria-hidden="true"></i>
-          <a href="" rel="noopener" target="_blank" class="btn-link fw-normal has-external-link" aria-label="Site web avenir.etti.com (ouverture dans un nouvel onglet)">avenir.etti.com</a>
+          <a href="" rel="noopener" target="_blank" class="has-external-link text-truncate" aria-label="Site web avenir.etti.com (ouverture dans un nouvel onglet)">avenir.etti.com</a>
         </li>
       </ul>
       <a href="#" class="btn btn-secondary btn-block mt-3">Voir la fiche de l'entreprise</a>

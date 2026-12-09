@@ -76,7 +76,7 @@ const renderBoxCoordonnees = () => `
     </li>
     <li id="collapseMail01Show" class="collapse has-no-transition show collapseMail01">
       <i class="ri-mail-line fw-normal me-2" aria-hidden="true"></i>
-      <button class="btn-link fw-normal" type="button" data-bs-toggle="collapse" data-bs-target=".collapseMail01" aria-expanded="false" aria-controls="collapseMail01Show collapseMail01Hide">
+      <button class="btn-link" type="button" data-bs-toggle="collapse" data-bs-target=".collapseMail01" aria-expanded="false" aria-controls="collapseMail01Show collapseMail01Hide">
         <span>Afficher l’adresse e-mail</span>
       </button>
     </li>
@@ -98,7 +98,7 @@ const renderBoxCoordonnees = () => `
     </li>
     <li>
       <i class="ri-global-line fw-normal me-2" aria-hidden="true"></i>
-      <a href="http://www.garage-martinet.com" rel="noopener" target="_blank" class="btn-link fw-normal has-external-link text-truncate" aria-label="Site web www.garage-martinet.com (ouverture dans un nouvel onglet)">
+      <a href="http://www.garage-martinet.com" rel="noopener" target="_blank" class="has-external-link text-truncate" aria-label="Site web www.garage-martinet.com (ouverture dans un nouvel onglet)">
         http://www.garage-martinet.com
       </a>
     </li>
