@@ -1,4 +1,4 @@
-import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{a as t,o as n}from"./blocks-D1QhzLdh.js";import{i as r,r as i}from"./react-P2mKXNl2.js";import{s as a}from"./chunk-242VQQM5-CLv9ByXm.js";function o(e){let n={a:`a`,h1:`h1`,h2:`h2`,li:`li`,p:`p`,strong:`strong`,ul:`ul`,...r(),...e.components};return(0,c.jsxs)(c.Fragment,{children:[(0,c.jsx)(t,{title:`Bienvenue`}),`
+import{n as e}from"./rolldown-runtime-DkW27tQK.js";import{a as t,o as n}from"./blocks-Dyt8Vnzw.js";import{i as r,r as i}from"./react-P2mKXNl2.js";import{s as a}from"./chunk-242VQQM5-CLv9ByXm.js";function o(e){let n={a:`a`,h1:`h1`,h2:`h2`,li:`li`,p:`p`,strong:`strong`,ul:`ul`,...r(),...e.components};return(0,c.jsxs)(c.Fragment,{children:[(0,c.jsx)(t,{title:`Bienvenue`}),`
 `,(0,c.jsx)(n.h1,{id:`documentation-du-thème-itou`,children:`Documentation du thème Itou`}),`
 `,(0,c.jsxs)(n.p,{children:[`Bienvenue sur le Storybook du `,(0,c.jsx)(n.strong,{children:`theme-itou`}),`.`]}),`
 `,(0,c.jsxs)(n.p,{children:[`Cette documentation présente les composants, les styles et les patterns utilisés dans l’écosystème de la plateforme de l’inclusion.
