@@ -180,6 +180,13 @@ select.form-select {
   border-bottom-right-radius: 0 !important;
 }
 
+// Keep padding-right on selects: it reserves room for the chevron (and validation icon)
+.input-group > .form-select:not(:last-child) {
+  border-right: 0 !important;
+  border-top-right-radius: 0 !important;
+  border-bottom-right-radius: 0 !important;
+}
+
 .invalid-feedback {
   > a {
     color: $form-invalid-color;
@@ -223,12 +230,13 @@ select.form-control {
 }
 
 .input-group {
-  .form-control {
+  .form-control,
+  .form-select {
     outline: 0 !important;
     box-shadow: none !important;
   }
 
-  &:has(.form-control:focus) {
+  &:has(.form-control:focus, .form-select:focus) {
     outline-offset: 2px;
     outline: $blue 2px solid;
     border-radius: $input-border-radius;
@@ -238,7 +246,7 @@ select.form-control {
     outline: 0;
   }
 
-  &:has(.form-control:focus-visible) {
+  &:has(.form-control:focus-visible, .form-select:focus-visible) {
     outline-offset: 2px;
     outline: $blue 2px solid;
     border-radius: $input-border-radius;

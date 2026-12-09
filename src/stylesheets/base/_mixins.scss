@@ -16,17 +16,10 @@
     @include gradient-bg($active);
     border-color: $active;
     @if $enable-shadows {
-      @include box-shadow(
-        $btn-box-shadow,
-        0 0 0 $btn-focus-width rgba(mix(color-yiq($base), $base, 15%), 0.5)
-      );
+      @include box-shadow($btn-box-shadow, 0 0 0 $btn-focus-width rgba(mix(color-yiq($base), $base, 15%), 0.5));
     } @else {
       // Avoid using mixin so we can pass custom focus shadow properly
-      box-shadow: 0
-        0
-        0
-        $btn-focus-width
-        rgba(mix(color-yiq($base), $base, 15%), 0.5);
+      box-shadow: 0 0 0 $btn-focus-width rgba(mix(color-yiq($base), $base, 15%), 0.5);
     }
   }
 
@@ -56,7 +49,7 @@
 
 @each $color, $value in $theme-colors {
   .btn-#{$color} {
-    @if $color == 'primary' {
+    @if $color == "primary" {
       color: $white !important;
       background-color: $button !important;
       border-color: $button !important;
@@ -80,7 +73,7 @@
       }
     }
 
-    @if $color == 'secondary' {
+    @if $color == "secondary" {
       color: $button !important;
       background-color: $button-lightest !important;
       border-color: $button-lightest !important;
@@ -104,7 +97,7 @@
       }
     }
 
-    @if $color == 'success' {
+    @if $color == "success" {
       color: $success !important;
       background-color: $success-lighter !important;
       border-color: $success-lighter !important;
@@ -128,7 +121,7 @@
       }
     }
 
-    @if $color == 'warning' {
+    @if $color == "warning" {
       color: $warning !important;
       background-color: $warning-lighter !important;
       border-color: $warning-lighter !important;
@@ -152,7 +145,7 @@
       }
     }
 
-    @if $color == 'danger' {
+    @if $color == "danger" {
       color: $danger !important;
       background-color: $danger-lighter !important;
       border-color: $danger-lighter !important;
@@ -176,7 +169,7 @@
       }
     }
 
-    @if $color == 'info' {
+    @if $color == "info" {
       color: $info !important;
       background-color: $info-lighter !important;
       border-color: $info-lighter !important;
@@ -200,7 +193,7 @@
       }
     }
 
-    @if $color == 'important' {
+    @if $color == "important" {
       color: $important !important;
       background-color: $important-lighter !important;
       border-color: $important-lighter !important;
@@ -226,7 +219,7 @@
   }
 
   .btn-outline-#{$color} {
-    @if $color == 'primary' {
+    @if $color == "primary" {
       color: $button !important;
       background-color: transparent !important;
       border-color: $button !important;
@@ -250,7 +243,7 @@
       }
     }
 
-    @if $color == 'white' {
+    @if $color == "white" {
       color: $white !important;
       background-color: transparent !important;
       border-color: $white !important;
@@ -300,6 +293,12 @@
         .duet-date,
         .select2-container {
           width: #{$map-width} !important;
+        }
+
+        // Inside an input-group, width is driven by the group: restore Bootstrap's flex behavior
+        .input-group > .form-control,
+        .input-group > .form-select {
+          width: 1% !important;
         }
       }
     }
