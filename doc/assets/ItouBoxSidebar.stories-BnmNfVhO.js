@@ -15,6 +15,20 @@ import{n as e}from"./rolldown-runtime-DkW27tQK.js";function t(){let e=document.q
         <span class="visually-hidden">Copier</span>
       </button>
     </li>
+    <li id="collapseMail01Show" class="collapse has-no-transition show collapseMail01">
+      <i class="ri-mail-line fw-normal me-2" aria-hidden="true"></i>
+      <button class="btn-link" type="button" data-bs-toggle="collapse" data-bs-target=".collapseMail01" aria-expanded="false" aria-controls="collapseMail01Show collapseMail01Hide">
+        <span>Afficher l’adresse e-mail</span>
+      </button>
+    </li>
+    <li id="collapseMail01Hide" class="collapse has-no-transition collapseMail01">
+      <i class="ri-mail-line fw-normal me-2" aria-hidden="true"></i>
+      <a href="mailto:contact+ei@inclusion.gouv.fr" aria-label="Contact par mail contact+test-ei@inclusion.gouv.fr" class="text-truncate">contact+test-ei@inclusion.gouv.fr</a>
+      <button class="btn-link fw-medium ms-1" type="button" data-it-clipboard-button="copy" data-it-copy-to-clipboard="contact+ei@inclusion.gouv.fr" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-trigger="manual" data-bs-title="Copié !">
+        <i class="ri-file-copy-line fw-normal" aria-hidden="true"></i>
+        <span class="visually-hidden">Copier</span>
+      </button>
+    </li>
     <li>
       <i class="ri-phone-line fw-normal me-2" aria-hidden="true"></i>
       +3 3 (0 )1 92 00 69 52
@@ -25,7 +39,7 @@ import{n as e}from"./rolldown-runtime-DkW27tQK.js";function t(){let e=document.q
     </li>
     <li>
       <i class="ri-global-line fw-normal me-2" aria-hidden="true"></i>
-      <a href="http://www.garage-martinet.com" rel="noopener" target="_blank" class="btn-link fw-normal has-external-link" aria-label="Site web (ouverture dans un nouvel onglet)">
+      <a href="http://www.garage-martinet.com" rel="noopener" target="_blank" class="has-external-link text-truncate" aria-label="Site web www.garage-martinet.com (ouverture dans un nouvel onglet)">
         http://www.garage-martinet.com
       </a>
     </li>
