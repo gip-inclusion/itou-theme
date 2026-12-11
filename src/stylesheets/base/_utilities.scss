@@ -61,6 +61,22 @@ $utilities: map-merge(
             ),
         )
       ),
+    "min-viewport-height": map-merge(
+        map-get($utilities, "min-viewport-height"),
+        (
+          responsive: true,
+          values: map-merge(
+              map-get(map-get($utilities, "min-viewport-height"), "values"),
+              (
+                25: 25vh,
+                33: 33vh,
+                50: 50vh,
+                66: 66vh,
+                75: 75vh,
+              )
+            ),
+        )
+      ),
     "white-space": map-merge(
         map-get($utilities, "white-space"),
         (

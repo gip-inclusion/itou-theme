@@ -7,24 +7,27 @@ export default {
     docs: {
       description: {
         component: `
-Classes utilitaires de dimensionnement (largeur et hauteurs max).
+Classes utilitaires de dimensionnement (largeur, hauteurs max et min).
 
 ### Anatomie
 1. **Width** — Classes \`.w-*\` pour définir la largeur.
 2. **Max-width** — Classes \`.mw-*\` pour borner la largeur maximale.
 3. **Max-height** — Classes \`.mh-*\` pour borner la hauteur maximale.
-4. **Responsive** — Variantes disponibles par breakpoint (<code>-sm-</code>, <code>-md-</code>, <code>-lg-</code>, <code>-xl-</code>, <code>-xxl-</code>, <code>-xxxl-</code>).
+4. **Min-height (viewport)** — Classes \`.min-vh-*\` pour imposer une hauteur minimale relative à la hauteur de l'écran.
+5. **Responsive** — Variantes disponibles par breakpoint (<code>-sm-</code>, <code>-md-</code>, <code>-lg-</code>, <code>-xl-</code>, <code>-xxl-</code>, <code>-xxxl-</code>).
 
 ### Notation
 - \`.w-{value}\`
 - \`.mw-{value}\`
 - \`.mh-{value}\`
-- Version responsive : \`.w-md-50\`, \`.mw-lg-75\`, \`.mh-xl-50vh\`, etc.
+- \`.min-vh-{value}\`
+- Version responsive : \`.w-md-50\`, \`.mw-lg-75\`, \`.mh-xl-50vh\`, \`.min-vh-md-50\`, etc.
 
 ### Valeurs custom ajoutées dans l'API Utilities
 - <code>width</code> : <code>25</code>, <code>33</code>, <code>40</code>, <code>50</code>, <code>66</code>, <code>75</code>, <code>50px</code>, <code>100px</code>, <code>200px</code>, <code>300px</code>, <code>400px</code>
 - <code>max-width</code> : <code>25</code>, <code>33</code>, <code>50</code>, <code>66</code>, <code>75</code>
 - <code>max-height</code> : <code>25</code>, <code>33</code>, <code>50</code>, <code>66</code>, <code>75</code>, <code>25vh</code>, <code>33vh</code>, <code>50vh</code>, <code>66vh</code>, <code>75vh</code>, <code>100vh</code>
+- <code>min-viewport-height</code> : <code>25</code>, <code>33</code>, <code>50</code>, <code>66</code>, <code>75</code> (en <code>vh</code>, en complément de <code>100</code> fourni par Bootstrap)
 
 **Documentation Bootstrap** : <a href="https://getbootstrap.com/docs/5.3/utilities/sizing/" target="_blank" rel="noopener noreferrer" class="has-external-link">Sizing</a>
 `,
@@ -69,13 +72,22 @@ const maxHeightValues = [
   { token: "100vh", css: "100vh" },
 ];
 
+const minViewportHeightValues = [
+  { token: "25", css: "25vh" },
+  { token: "33", css: "33vh" },
+  { token: "50", css: "50vh" },
+  { token: "66", css: "66vh" },
+  { token: "75", css: "75vh" },
+  { token: "100", css: "100vh" },
+];
+
 const renderValuesTable = (title, prefix, values) => {
   const rows = values
     .map(({ token, css }) => `<tr><td><code>.${prefix}-${token}</code></td><td>${css}</td></tr>`)
     .join("");
 
   return `
-<div class="col-12 col-lg-4">
+<div class="col-12 col-md-6 col-xl-3">
   <div class="card h-100">
     <div class="card-header"><strong>${title}</strong></div>
     <div class="card-body p-0">
@@ -99,6 +111,7 @@ const renderValuesTables = () => {
   ${renderValuesTable("Width", "w", widthValues)}
   ${renderValuesTable("Max-width", "mw", maxWidthValues)}
   ${renderValuesTable("Max-height", "mh", maxHeightValues)}
+  ${renderValuesTable("Min-height (viewport)", "min-vh", minViewportHeightValues)}
 </div>
   `;
 };
@@ -166,6 +179,27 @@ const renderMaxHeightExamples = () => {
   `;
 };
 
+const renderMinViewportHeightExamples = () => {
+  return `
+<div class="card">
+  <div class="card-header"><strong>Exemples min-height viewport (.min-vh-*)</strong></div>
+  <div class="card-body">
+    <div class="row g-3 align-items-start">
+      <div class="col-12 col-md-4">
+        <div class="min-vh-25 bg-light border rounded p-2">.min-vh-25</div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="min-vh-33 bg-light border rounded p-2">.min-vh-33</div>
+      </div>
+      <div class="col-12 col-md-4">
+        <div class="min-vh-25 min-vh-lg-50 bg-light border rounded p-2">.min-vh-25 .min-vh-lg-50 (responsive)</div>
+      </div>
+    </div>
+  </div>
+</div>
+  `;
+};
+
 const render = () => {
   return `
 <section class="vstack gap-4">
@@ -173,6 +207,7 @@ const render = () => {
   ${renderWidthExamples()}
   ${renderMaxWidthExamples()}
   ${renderMaxHeightExamples()}
+  ${renderMinViewportHeightExamples()}
 </section>
   `;
 };
@@ -184,7 +219,7 @@ export const Default = {
     docs: {
       controls: { disable: true },
       description: {
-        story: "Référence des utilitaires de dimensionnement et exemples visuels (`w-*`, `mw-*`, `mh-*`).",
+        story: "Référence des utilitaires de dimensionnement et exemples visuels (`w-*`, `mw-*`, `mh-*`, `min-vh-*`).",
       },
     },
   },
