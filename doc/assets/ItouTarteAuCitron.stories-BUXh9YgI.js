@@ -1,9 +1,9 @@
 import{n as e}from"./rolldown-runtime-DkW27tQK.js";var t,n,r,i,a;function o(){return(o=e((()=>{t={title:`Libraries/Tarte au citron`,decorators:[e=>`<div style="max-width: 1000px; margin: 0 auto;">${e()}</div>`],tags:[`autodocs`],parameters:{layout:`padded`,docs:{description:{component:`
-Intégration de <a href="https://tarteaucitron.io/fr/" target="_blank" rel="noopener noreferrer" class="has-external-link">Tarte au citron 1.29.0</a> avec le thème Itou.
+Intégration de <a href="https://tarteaucitron.io/fr/" target="_blank" rel="noopener noreferrer" class="has-external-link">Tarte au citron 1.39.0</a> avec le thème Itou.
 
 Pour l'utiliser, inclure le script via CDN :
 
-<pre><script src="https://cdn.jsdelivr.net/npm/tarteaucitronjs@1.29.0/tarteaucitron.min.js"><\/script></pre>
+<pre><script src="https://cdn.jsdelivr.net/npm/tarteaucitronjs@1.39.0/tarteaucitron.min.js"><\/script></pre>
 
 Puis appeler <code>tarteaucitron.init({...})</code> avec la configuration souhaitée.
 
