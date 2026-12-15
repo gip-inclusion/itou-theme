@@ -7,11 +7,11 @@ export default {
     docs: {
       description: {
         component: `
-Intégration de <a href="https://tarteaucitron.io/fr/" target="_blank" rel="noopener noreferrer" class="has-external-link">Tarte au citron 1.29.0</a> avec le thème Itou.
+Intégration de <a href="https://tarteaucitron.io/fr/" target="_blank" rel="noopener noreferrer" class="has-external-link">Tarte au citron 1.39.0</a> avec le thème Itou.
 
 Pour l'utiliser, inclure le script via CDN :
 
-<pre><script src="https://cdn.jsdelivr.net/npm/tarteaucitronjs@1.29.0/tarteaucitron.min.js"></script></pre>
+<pre><script src="https://cdn.jsdelivr.net/npm/tarteaucitronjs@1.39.0/tarteaucitron.min.js"></script></pre>
 
 Puis appeler <code>tarteaucitron.init({...})</code> avec la configuration souhaitée.
 

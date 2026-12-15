@@ -1,5 +1,6 @@
 @charset "UTF-8";
 
+// v1.39.0
 /* min ready */
 div#tarteaucitronMainLineOffset,
 .tarteaucitronBorder {
@@ -611,6 +612,10 @@ div#tarteaucitronServices {
   display: block;
 }
 
+li.tarteaucitronLine .tarteaucitronName span.tarteaucitronServiceDescription {
+  display: block;
+}
+
 .cookie-list {
   list-style: none;
   padding: 0;
@@ -949,7 +954,6 @@ span#tarteaucitronDisclaimerAlert {
 .tarteaucitronAlertBigBottom {
   bottom: 0;
 }
-
 
 .tarteaucitronAlertBigTop,
 .tarteaucitronAlertBigBottom {
@@ -1464,6 +1468,17 @@ span.tarteaucitronTitle.tarteaucitronH3 {
 #tarteaucitronRoot.tarteaucitronSize-middle #tarteaucitronAlertBig::before,
 #tarteaucitronRoot.tarteaucitronSize-popup #tarteaucitronAlertBig::before {
   content: var(--tacTitleBanner);
+}
+
+/* opt-in: also show the title banner on the top/bottom bars (showTitleBanner parameter) */
+#tarteaucitronRoot.tarteaucitronTitleBanner.tarteaucitronSize-bottom #tarteaucitronAlertBig::before,
+#tarteaucitronRoot.tarteaucitronTitleBanner.tarteaucitronSize-top #tarteaucitronAlertBig::before {
+  content: var(--tacTitleBanner);
+  display: block;
+  text-align: left;
+  font-size: 18px;
+  padding: 0 10px;
+  margin-bottom: 8px;
 }
 
 /* middle banner */
